@@ -28,7 +28,7 @@ pcap_inner(){
 
 conntrack_events(){
     mkdir -p /host/tmp/collect/
-    chroot /host conntrack -E -o extended,timestamp | grep udp | grep -e 4444 -e 3333 > /host/tmp/collect/conntrack-events.txt
+    chroot /host conntrack -E -o extended,timestamp 2>&1 > /host/tmp/collect/conntrack-events.txt
 }
 
 term() {
