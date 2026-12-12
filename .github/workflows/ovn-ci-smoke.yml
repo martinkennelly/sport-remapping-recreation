@@ -1,0 +1,10 @@
+name: ovn-ci
+on:
+  pull_request:
+    branches: [test/ovn-ci-rerun-7454]
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'OVN CI rerun comment smoke test'
